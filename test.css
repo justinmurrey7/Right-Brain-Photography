@@ -1,0 +1,29 @@
+/* Color palette*/
+:root {
+  --bg-main: #fafbfd;
+  --bg-nav: #dce4eb;
+  --bg-card: #edf2f4;
+  --text-primary: #162336;
+  --text-secondary: #4a5568;
+  --accent-teal: #769a98;
+  --accent-warm: #d8a48f;
+}
+
+body {
+  background-color: var(--bg-main);
+}
+
+a {
+  cursor: pointer;
+}
+/* Main header and NAV bar styles */
+.main-header {
+  background-color: var(--bg-nav);
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 60px;
+  background-color: var(--bg-nav);
+  border-bottom: 1px solid var(--text-secondary);
+}
+/* main project */
